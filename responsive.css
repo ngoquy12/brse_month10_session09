@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Áp dụng giành cho thiết bị di động */
+@media screen and (max-width: 479px) {
+  /* Đi style cho phần tử  */
+  .heading-1 {
+    font-size: 16px;
+    color: red;
+  }
+}
+
+/* Áp dụng giành cho thiết bị tablet nằm dọc */
+@media screen and (min-width: 480px) and (max-width: 767px) {
+  .heading-1 {
+    font-size: 24px;
+    color: aqua;
+  }
+}
+
+/* Áp dụng giành cho thiết bị tablet nằm ngang */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .heading-1 {
+    font-size: 30px;
+    color: blueviolet;
+  }
+}
+
+/* Áp dụng giành cho thiết bị laptop */
+@media screen and (min-width: 1024px) and (max-width: 1199px) {
+  .heading-1 {
+    font-size: 36px;
+    color: brown;
+  }
+}
+
+/* Áp dụng giành cho máy tính bàn */
+@media screen and (min-width: 1200px) {
+  .heading-1 {
+    font-size: 40px;
+    font-weight: 900;
+    color: blue;
+  }
+}
+
+.header {
+  height: 50px;
+  width: 100%;
+  background-color: orange;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  gap: 10px;
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  gap: 10px;
+}
+
+.header-left {
+}
+
+.header-right {
+}
